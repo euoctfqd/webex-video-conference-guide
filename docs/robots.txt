@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://euoctfqd.github.io/webex-video-conference-guide/sitemap.xml
