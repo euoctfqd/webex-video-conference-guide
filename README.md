@@ -1,5 +1,8 @@
 # Webex Video Conference — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Webex Video Conference setup guide](https://euoctfqd.github.io/webex-video-conference-guide/)
+
 ---
 
 <table>
