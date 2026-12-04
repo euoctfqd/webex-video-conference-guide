@@ -1,8 +1,5 @@
 # Webex Video Conference — Download Latest Full Version for Windows
 
-<!-- ste-pages-link -->
-> **Indexed guide (GitHub Pages):** [Webex Video Conference setup guide](https://euoctfqd.github.io/webex-video-conference-guide/)
-
 ---
 
 <table>
@@ -153,17 +150,17 @@ Adjust notifications and general preferences.
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-30)
+## Today’s note (2026-12-04)
 
-**Guide last reviewed:** 2026-11-30  
+**Guide last reviewed:** 2026-12-04  
 Guide copy was refreshed for Windows download and setup readers.
 
 ### Tip of the day
-Prefer architecture-matched Windows installers (x64 on most PCs) over random portable mirrors.
+After install, launch once and confirm the main window opens before troubleshooting advanced features.
 
 ### Related tools today
-- [Outline Client](https://softzenix.pro/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
-- [Psiphon](https://softzenix.pro/psiphon/) — Censorship circumvention tool with multiple transports.
-- [Everything](https://softzenix.pro/everything/) — Instant filename search across your entire NTFS drives.
+- [7-Zip](https://softzenix.pro/7-zip/) — High-compression file archiver with wide format support.
+- [Notepad++](https://softzenix.pro/notepad-plus-plus/) — Free source-code oriented text editor for Windows.
+- [Microsoft PowerToys](https://softzenix.pro/powertoys/) — Official Microsoft utilities for power users on Windows.
 
 *Auto-refreshed documentation note for [softzenix.pro](https://softzenix.pro/webex-video-conference/) — Webex Video Conference guide.*
